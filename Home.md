@@ -1,6 +1,6 @@
 Welcome to the forthehome wiki!
 
-●　[会议录像索引页](https://github.com/forthehome/forthehome/wiki/%E4%BC%9A%E8%AE%AE%E5%BD%95%E5%83%8F)
+●　[会议录像索引页](https://github.com/forthehome/forthehome/wiki/%E4%BC%9A%E8%AE%AE%E5%BD%95%E5%83%8F%E7%B4%A2%E5%BC%95)
 
 ●　[判决书索引页](https://github.com/forthehome/forthehome/wiki/%E5%88%A4%E5%86%B3%E4%B9%A6%E7%B4%A2%E5%BC%95)
 
