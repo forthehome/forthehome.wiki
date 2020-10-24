@@ -1,4 +1,8 @@
 Welcome to the forthehome wiki!
+
+# 片区分布图
+![avatar](https://raw.githubusercontent.com/forthehome/forthehome/master/public/images/block-area_20201025012927.jpg)
+
 # 小区片区微信入口
 http://xinkaiyiqi.com
 
