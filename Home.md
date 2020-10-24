@@ -1,4 +1,7 @@
 Welcome to the forthehome wiki!
+# 小区片区微信入口
+http://xinkaiyiqi.com
+
 # 2015版业主公约
 [2015版业主公约（点击查看）](https://github.com/forthehome/forthehome/blob/master/public/document/20150411业主大会公约.pdf)
 
